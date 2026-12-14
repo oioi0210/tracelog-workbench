@@ -1,0 +1,6 @@
+.tracelog/
+node_modules/
+.env
+.env.*
+*.vsix
+*.pdf

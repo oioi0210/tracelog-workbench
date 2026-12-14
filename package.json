@@ -1,0 +1,48 @@
+{
+  "name": "tracelog-workbench",
+  "displayName": "TraceLog",
+  "description": "작업 이유와 Git 변경 기록을 연결하고 검색합니다.",
+  "version": "1.0.0",
+  "publisher": "oioi0210",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./src/extension.js",
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false
+    },
+    "virtualWorkspaces": {
+      "supported": false
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "tracelog.startSession",
+        "title": "TraceLog: 작업 기록 시작"
+      },
+      {
+        "command": "tracelog.endSession",
+        "title": "TraceLog: 작업 기록 종료"
+      },
+      {
+        "command": "tracelog.discardSession",
+        "title": "TraceLog: 진행 중인 기록 폐기"
+      },
+      {
+        "command": "tracelog.viewLogs",
+        "title": "TraceLog: 기록 검색 및 열기"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
